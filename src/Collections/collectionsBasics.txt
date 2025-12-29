@@ -1,0 +1,19 @@
+Collections:
+
+ 1) List - is an Interface, an ordered collection, may contain duplicates
+         - below classes implement List interface
+ 	- ArrayList
+ 	- LinkedList
+ 	- Vector
+ 
+ 2) Set - is a collection that cannot contain duplicates, iteration cannot be in an ordered manner
+        - below classes implement Set interface
+    - HashSet
+    - LinkedHashSet
+    - TreeSet
+    
+ 3) Map - is a collection with key-value pairs, cannot contains duplicate keys, but can contain duplicate values
+        - below classes implement Map interface
+    - HashMap
+    - TreeMap
+    - LinkedHashMap
